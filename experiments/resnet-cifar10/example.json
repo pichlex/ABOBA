@@ -1,0 +1,21 @@
+{
+  "experiment_type": "resnet",
+  "dataset": "cifar10",
+  "model": "resnet18",
+  "optimizer": "sgd",
+  "batch_size": 128,
+  "epochs": 200,
+  "lr": 0.01,
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "scheduler": "cosine",
+  "scheduler_T_max": 200,
+  "scheduler_eta_min": 0.000001,
+  "adaptive_batch": true,
+  "adaptive_batch_strategy": "aboba-sgd-iter",
+  "batch_size_multiplier": 2.0,
+  "epoch_start_ab": 2,
+  "seed": 1,
+  "report_to": "mlflow",
+  "mlflow_experiment": "resnet-cifar10-sgd-cifar10-aboba-sgd-iter-bs128-seed1-abm2"
+}

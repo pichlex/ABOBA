@@ -1,0 +1,22 @@
+{
+  "experiment_type": "resnet",
+  "dataset": "cifar100",
+  "model": "resnet34",
+  "optimizer": "adamw",
+  "batch_size": 64,
+  "epochs": 40,
+  "lr": 0.0001,
+  "weight_decay": 0.005,
+  "scheduler": "cosine",
+  "scheduler_T_max": 40,
+  "scheduler_eta_min": 0.00001,
+  "adaptive_batch_min": 10,
+  "adaptive_batch_max": 4096,
+  "adaptive_batch": true,
+  "adaptive_batch_strategy": "aboba-adamw",
+  "batch_size_multiplier": 0.02,
+  "epoch_start_ab": 2,
+  "seed": 1,
+  "report_to": "mlflow",
+  "mlflow_experiment": "resnet-cifar100-adamw-cifar100-aboba-adamw-bs64-seed1-abm0p02"
+}
